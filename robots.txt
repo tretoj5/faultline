@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faultline-1gs.pages.dev/sitemap.xml
