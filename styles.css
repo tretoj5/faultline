@@ -331,7 +331,12 @@ a { color: var(--paper); text-decoration: none; }
   .hero-sub { max-width: none; }
   .brief { max-width: 34rem; }
   .route { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 40px; }
+  /* One line per step, so each node stays connected to its label. */
   .route::before { display: none; }
+  .route li::before {
+    content: ""; position: absolute; top: 5px; left: 0; right: 0;
+    height: 1px; background: var(--hairline);
+  }
   .grid-3 { grid-template-columns: 1fr 1fr; }
   .tile-bloom { grid-column: 1 / -1; }
 }
